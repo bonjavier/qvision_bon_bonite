@@ -1,0 +1,32 @@
+{
+  "name": "qvision_bon_bonite",
+  "version": "1.0.0",
+  "description": "reto tecnico de automatización para Qvision sitio web bon-bonite",
+  "main": "index.js",
+  "scripts": {
+    "test:registro":  "npx playwright test tests/registro_usuario.spec.ts --output=test-results/registro_usuario",
+    "test:compra":    "npx playwright test tests/compra_producto.spec.ts   --output=test-results/compra_producto",
+    "test:servicio":  "npx playwright test tests/servicio_cliente.spec.ts  --output=test-results/servicio_cliente",
+    "test:all":       "npm run test:registro && npm run test:compra && npm run test:servicio"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bonjavier/qvision_bon_bonite.git"
+  },
+  "keywords": [],
+  "author": "Javier David Duran Garcia",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bonjavier/qvision_bon_bonite/issues"
+  },
+  "homepage": "https://github.com/bonjavier/qvision_bon_bonite#readme",
+  "devDependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
